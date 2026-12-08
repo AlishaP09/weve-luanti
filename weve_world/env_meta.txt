@@ -3,5 +3,5 @@ lbm_introduction_times = xpanes:gen2~0;farming:start_nodetimer_wheat~0;doors:rep
 lbm_introduction_times_version = 1
 time_of_day = 6000
 last_clear_objects_time = 0
-game_time = 131315
+game_time = 153380
 EnvArgsEnd
